@@ -25,4 +25,4 @@ Pick one language for each template. Both versions use the same acceptance crite
 
 [中文指南](docs/GUIDE.md) · [English guide](docs/GUIDE.en.md) · [提问清单](OWNER.md) · [Owner checklist](OWNER.en.md) · [更新记录](CHANGELOG.md) · [Changelog](CHANGELOG.en.md)
 
-[双对话验收 · Dual Codex Review](https://github.com/3048213527-collab/dual-codex-review) · [作者主页 · Profile](https://github.com/3048213527-collab)
+[双对话验收 · Dual Codex Review](https://github.com/RainbowDashLab/dual-codex-review) · [作者主页 · Profile](https://github.com/RainbowDashLab)

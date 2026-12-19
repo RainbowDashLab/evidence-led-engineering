@@ -30,10 +30,10 @@
 - 沿改动和依赖选择回归范围，保留项目必验项。只有证据完整、条件适用时才沿用旧结果。
 - 增加四个场景，说明何时该重测、何时换办法。使用者也能用两句追问检查投入是否合理。
 
-[查看实际改动](https://github.com/3048213527-collab/evidence-led-engineering/compare/b68f05e...7913760) · [下载 v1.1 手册](downloads/AI-Playbook-v1.1.zip)
+[查看实际改动](https://github.com/RainbowDashLab/evidence-led-engineering/compare/b68f05e...7913760) · [下载 v1.1 手册](downloads/AI-Playbook-v1.1.zip)
 
 ## v1.0 · 建立协作流程
 
 提供使用者指南、通用提示词、Codex 技能和三份工程参考。涵盖复现、选型、回归、交付与中断恢复。随后补充换机安装及开工示例。
 
-[查看初版](https://github.com/3048213527-collab/evidence-led-engineering/tree/49b6374) · [下载 v1.0 手册](downloads/AI-Playbook-v1.0.zip)
+[查看初版](https://github.com/RainbowDashLab/evidence-led-engineering/tree/49b6374) · [下载 v1.0 手册](downloads/AI-Playbook-v1.0.zip)

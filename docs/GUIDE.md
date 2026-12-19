@@ -38,14 +38,14 @@
 |我只想在普通聊天里试一下|复制 [通用提示词](../PROMPT.md) 的正文，最后加上你的任务|
 |我经常用 Codex 写程序|按下方步骤安装一次，以后选「人机协作与工程验收」|
 |我知道哪里不好用，说不清怎么改|打开 [给使用者的提问清单](../OWNER.md)，挑能回答的几项|
-|我想让另一个 AI 独立检查|用配套的 [双 Codex 交叉验收工作流](https://github.com/3048213527-collab/dual-codex-review)|
+|我想让另一个 AI 独立检查|用配套的 [双 Codex 交叉验收工作流](https://github.com/RainbowDashLab/dual-codex-review)|
 
 ### 在新电脑上安装
 
 将这段话发给 Codex。已有同名技能时先比对，避免覆盖自己改过的内容。
 
 ```text
-请用 $skill-installer 从 https://github.com/3048213527-collab/evidence-led-engineering/tree/main/evidence-led-engineering 安装 evidence-led-engineering。
+请用 $skill-installer 从 https://github.com/RainbowDashLab/evidence-led-engineering/tree/main/evidence-led-engineering 安装 evidence-led-engineering。
 如果已有同名版本，先对比差异，保留本地修改。安装后告诉我怎样调用。
 ```
 

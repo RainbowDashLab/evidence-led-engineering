@@ -22,14 +22,14 @@ Preserve real screen assistance. Start read-only. Locate the first misclassifica
 
 An exception for apples could pass the first case alone. The others test generalization and existing behavior. Record actual results separately.
 
-For ordinary chat, copy [the prompt](../PROMPT.en.md) and add your task. If the solution is unclear, use [the checklist](../OWNER.en.md). For independent review, try [Dual Codex Review](https://github.com/3048213527-collab/dual-codex-review).
+For ordinary chat, copy [the prompt](../PROMPT.en.md) and add your task. If the solution is unclear, use [the checklist](../OWNER.en.md). For independent review, try [Dual Codex Review](https://github.com/RainbowDashLab/dual-codex-review).
 
 ## Installation
 
 Send this to Codex on the new machine.
 
 ```text
-Use $skill-installer to install evidence-led-engineering from https://github.com/3048213527-collab/evidence-led-engineering/tree/main/evidence-led-engineering
+Use $skill-installer to install evidence-led-engineering from https://github.com/RainbowDashLab/evidence-led-engineering/tree/main/evidence-led-engineering
 Compare any existing copy first, preserve local changes and explain how to invoke it.
 ```
 

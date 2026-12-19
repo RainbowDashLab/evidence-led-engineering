@@ -20,10 +20,10 @@ Moved the tutorial to the [guide](docs/GUIDE.en.md) and archives to downloads. A
 
 Identify the risk and decision before spending more. Follow dependencies to select tests. Reuse applicable complete evidence while preserving required checks. Four examples illustrate when to change tactics.
 
-[Changes](https://github.com/3048213527-collab/evidence-led-engineering/compare/b68f05e...7913760) · [Original handbook](https://github.com/3048213527-collab/evidence-led-engineering/blob/main/downloads/AI-Playbook-v1.1.zip)
+[Changes](https://github.com/RainbowDashLab/evidence-led-engineering/compare/b68f05e...7913760) · [Original handbook](https://github.com/RainbowDashLab/evidence-led-engineering/blob/main/downloads/AI-Playbook-v1.1.zip)
 
 ## v1.0 · Initial workflow
 
 Owner guide, general prompt, Codex skill and three references on reproduction, design choices, regression, delivery and resumption. Installation and starter examples followed.
 
-[First version](https://github.com/3048213527-collab/evidence-led-engineering/tree/49b6374) · [Original handbook](https://github.com/3048213527-collab/evidence-led-engineering/blob/main/downloads/AI-Playbook-v1.0.zip)
+[First version](https://github.com/RainbowDashLab/evidence-led-engineering/tree/49b6374) · [Original handbook](https://github.com/RainbowDashLab/evidence-led-engineering/blob/main/downloads/AI-Playbook-v1.0.zip)
