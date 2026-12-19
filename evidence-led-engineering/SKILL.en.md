@@ -21,3 +21,13 @@ Read [continuity](references/continuity.en.md#resume). Start from the checkpoint
 ## References
 
 [Principles and diagnosis](references/principles.en.md) · [Testing and counterexamples](references/verification.en.md) · [Decisions and continuity](references/continuity.en.md)
+
+## Prevent one-off fixes and test overfitting
+
+- Reproduce the failure. Name the behavior to preserve and a counterexample that could disprove the diagnosis. Find the first divergence across input, routing, request, execution and output. Separate pre-existing defects, regressions, environment, test harness and model variance. Mark uncertainty.
+- For significant decisions, compare existing components and upstream options. Record version, license, limits, measured costs, rejection reasons and replacement path. Distinguish reading, adaptation, prototypes, controlled comparisons and integration. Among safe options meeting quality targets, favor low resident cost, latency and maintenance.
+- Justify each rule by failure class, false positives and removal criteria. Check duplicated responsibilities and replaceability. Keep permissions and resource limits deterministic. Never route language solely by length or keywords, or patch a single example, date or expected answer.
+- Preserve failures. Hold out whole families of paraphrases and test boundaries and near matches with different intent. Ablate suspect components in isolation. For AI tasks compare the base model, stable build and candidate, checking the effective mode separately.
+- Before another round, state which outcome would change the decision. Stop identical retries without new evidence. Record gaps, impact, fallback, retest conditions and resume point. Never pass a missing mandatory check. Reuse valid evidence while preserving affected regression, recovery and authorization checks.
+
+Carry the user’s round limit across interruptions. Detection alone is not a fix.

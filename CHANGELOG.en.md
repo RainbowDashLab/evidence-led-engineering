@@ -4,6 +4,10 @@
 
 [Home](README.md)
 
+## v1.4
+
+Added root-cause comparisons, held-out cases, ablation, resource checks and retry limits across interruptions.
+
 ## v1.3 · Bilingual edition
 
 Added English prompts, owner questions, a guide, skill instructions and engineering references. The skill ID and permission boundaries stay the same. Older downloads preserve their original language.

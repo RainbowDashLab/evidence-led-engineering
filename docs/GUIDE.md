@@ -8,7 +8,7 @@
 
 把一次含糊的报错变成能复现、能对照、能验收的任务。你说清哪里不对、什么不能丢，AI 负责找原因、比较方案，再拿结果给你看。
 
-**v1.3**　·　[直接用提示词](../PROMPT.md)　·　[下载 Codex Skill](../downloads/evidence-led-engineering-v1.3.zip)　·　[完整手册](../downloads/AI-Playbook-v1.3.zip)　·　[更新记录](../CHANGELOG.md)
+**v1.4**　·　[直接用提示词](../PROMPT.md)　·　[下载 Codex Skill](../downloads/evidence-led-engineering-v1.4.zip)　·　[完整手册](../downloads/AI-Playbook-v1.4.zip)　·　[更新记录](../CHANGELOG.md)
 
 ## 先试一句
 
@@ -49,7 +49,7 @@
 如果已有同名版本，先对比差异，保留本地修改。安装后告诉我怎样调用。
 ```
 
-也可下载 [独立技能包](../downloads/evidence-led-engineering-v1.3.zip)，解压后把整个 `evidence-led-engineering` 目录放到用户主目录下的 `.agents/skills/`。在 Codex 输入 `$` 查找技能。换电脑还要另带自己的项目和进度记录。
+也可下载 [独立技能包](../downloads/evidence-led-engineering-v1.4.zip)，解压后把整个 `evidence-led-engineering` 目录放到用户主目录下的 `.agents/skills/`。在 Codex 输入 `$` 查找技能。换电脑还要另带自己的项目和进度记录。
 
 ## 用它验收一次交付
 
@@ -75,4 +75,4 @@
 - [验证方法](../evidence-led-engineering/references/verification.md) · 选择回归、故障注入和压力测试
 - [选型与中断接续](../evidence-led-engineering/references/continuity.md) · 换人或换账号后从哪里继续
 
-downloads 目录保留历史压缩包，首次使用请选上方 v1.3 入口。技能提供工作方法，不能自行取得项目权限、执行发布或替你签收。当前仓库尚未指定开源许可证。
+downloads 目录保留历史压缩包，首次使用请选上方 v1.4 入口。技能提供工作方法，不能自行取得项目权限、执行发布或替你签收。当前仓库尚未指定开源许可证。

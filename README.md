@@ -4,7 +4,7 @@
 从一个真实故障开始，检查新改动，也保护原来好用的功能。<br>
 Start with a reproducible failure. Verify the change and protect the features that already work.
 
-**[中文提示词](PROMPT.md) · [English prompt](PROMPT.en.md) · [下载技能 · Skill ZIP](downloads/evidence-led-engineering-v1.3.zip?raw=true) · [完整手册 · Handbook](downloads/AI-Playbook-v1.3.zip?raw=true)**
+**[中文提示词](PROMPT.md) · [English prompt](PROMPT.en.md) · [下载技能 · Skill ZIP](downloads/evidence-led-engineering-v1.4.zip?raw=true) · [完整手册 · Handbook](downloads/AI-Playbook-v1.4.zip?raw=true)**
 
 ### 第一次怎么用 · Try it
 
@@ -20,7 +20,7 @@ Copy the prompt in your language and add the problem, or [install the skill](doc
 | 帮我看看屏幕上该点哪个按钮。<br>Look at my screen. Which button should I click? | 先请求授权<br>Ask permission first |
 | 把“点哪个按钮”翻成英语。<br>Translate “点哪个按钮” into English. | 只翻译，不看屏幕<br>Translate without screen access |
 
-**v1.3** · 可分别复制中英文模板。选择一个版本即可。<br>
+**v1.4** · 可分别复制中英文模板。选择一个版本即可。<br>
 Pick one language for each template. Both versions use the same acceptance criteria.
 
 [中文指南](docs/GUIDE.md) · [English guide](docs/GUIDE.en.md) · [提问清单](OWNER.md) · [Owner checklist](OWNER.en.md) · [更新记录](CHANGELOG.md) · [Changelog](CHANGELOG.en.md)
