@@ -2,7 +2,7 @@
 
 给一个 AI 助手用的中文提示词和 Codex 技能。让它复现问题、找出原因，再检查有没有把原本正常的功能改坏。
 
-**[复制通用提示词](PROMPT.md)** · [下载 Codex 技能](downloads/evidence-led-engineering-v1.1.zip) · [安装指南](docs/GUIDE.md#在新电脑上安装)
+**[复制通用提示词](PROMPT.md)** · [下载 Codex 技能](downloads/evidence-led-engineering-v1.1.zip?raw=true) · [下载完整手册](downloads/AI-Playbook-v1.1.zip?raw=true) · [安装指南](docs/GUIDE.md#在新电脑上安装)
 
 ## 第一次怎么用
 
@@ -21,3 +21,5 @@
 **v1.1** 加入了判断哪些测试值得重跑的方法。[查看更新](CHANGELOG.md)
 
 [完整指南](docs/GUIDE.md) · [提问清单](OWNER.md) · [想用两个 AI 交叉检查？](https://github.com/3048213527-collab/dual-codex-review)
+
+[← 返回作者主页](https://github.com/3048213527-collab)
