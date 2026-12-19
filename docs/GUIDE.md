@@ -6,7 +6,7 @@
 
 把一次含糊的报错变成能复现、能对照、能验收的任务。你说清哪里不对、什么不能丢，AI 负责找原因、比较方案，再拿结果给你看。
 
-**v1.1**　·　[直接用提示词](../PROMPT.md)　·　[下载 Codex Skill](../downloads/evidence-led-engineering-v1.1.zip)　·　[完整手册](../downloads/AI-Playbook-v1.1.zip)　·　[更新记录](../CHANGELOG.md)
+**v1.2**　·　[直接用提示词](../PROMPT.md)　·　[下载 Codex Skill](../downloads/evidence-led-engineering-v1.2.zip)　·　[完整手册](../downloads/AI-Playbook-v1.2.zip)　·　[更新记录](../CHANGELOG.md)
 
 ## 先试一句
 
@@ -47,7 +47,7 @@
 如果已有同名版本，先对比差异，保留本地修改。安装后告诉我怎样调用。
 ```
 
-也可下载 [独立技能包](../downloads/evidence-led-engineering-v1.1.zip)，解压后把整个 `evidence-led-engineering` 目录放到用户主目录下的 `.agents/skills/`。在 Codex 输入 `$` 查找技能。换电脑还要另带自己的项目和进度记录。
+也可下载 [独立技能包](../downloads/evidence-led-engineering-v1.2.zip)，解压后把整个 `evidence-led-engineering` 目录放到用户主目录下的 `.agents/skills/`。在 Codex 输入 `$` 查找技能。换电脑还要另带自己的项目和进度记录。
 
 ## 用它验收一次交付
 
@@ -55,6 +55,14 @@
 2. **修改时**，找到首次偏离预期的环节，比较成熟实现和现有代码的适用条件。
 3. **决定是否再测**，问“如果多跑一轮，什么结果会改变决定？”模拟请求正确后，要验证回答质量就得检查真实回答。安装包变了，仍要验证新包能否恢复。
 4. **收尾时**，让 AI 分开写清模拟测试、真实环境、实际部署和真人体验。没做的项目保留为待验。
+
+### 中断后怎么接着做
+
+同一项目已有断点时，直接说「继续」。换电脑或换会话时，先提供项目目录和断点位置。只安装技能不会带走之前的任务进度。
+
+> 继续原主线。先核对最新断点和实际执行记录，告诉我上一步做到哪里，再从未完成处接手。沿用有效授权，不重复提交。
+
+例如，测试已经完成，但对话在写报告时中断。接手时核对版本和结果，补写报告即可。若仅有启动记录，先确认任务是否还在运行。[查看五种接续情形](../evidence-led-engineering/references/continuity.md#中断后如何继续)
 
 > **v1.1 的变化**　为追加测试和重构提供取舍依据。可以沿用条件未变的证据，不能靠省额度跳过安全检查或必验项。[看四个判断案例](../evidence-led-engineering/references/verification.md#投入与验证范围)
 
@@ -65,4 +73,4 @@
 - [验证方法](../evidence-led-engineering/references/verification.md) · 选择回归、故障注入和压力测试
 - [选型与中断接续](../evidence-led-engineering/references/continuity.md) · 换人或换账号后从哪里继续
 
-downloads 目录保留历史压缩包，首次使用请选上方 v1.1 入口。技能提供工作方法，不能自行取得项目权限、执行发布或替你签收。当前仓库尚未指定开源许可证。
+downloads 目录保留历史压缩包，首次使用请选上方 v1.2 入口。技能提供工作方法，不能自行取得项目权限、执行发布或替你签收。当前仓库尚未指定开源许可证。
