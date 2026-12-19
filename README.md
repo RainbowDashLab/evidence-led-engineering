@@ -2,7 +2,23 @@
 
 给 AI 一套做事方法。用它排查故障时，先复现问题，再保护原来正常的场景，最后拿修改前后的结果来验收。
 
-## 第一次用
+## 换电脑后第一次用
+
+把下面一段交给新电脑上的 Codex，每台电脑安装一次即可。安装前可先打开 [技能说明](evidence-led-engineering/SKILL.md) 查看内容。
+
+```text
+请用 $skill-installer 从 https://github.com/3048213527-collab/evidence-led-engineering/tree/main/evidence-led-engineering 安装 evidence-led-engineering。若已有同名版本，先核对内容，不覆盖本地修改。完成后告诉我是否能调用。
+```
+
+## 每次开工
+
+在 Codex 打开项目，发下面这句话，把括号里的内容换成自己的需求。
+
+> 用 $evidence-led-engineering 帮我完成【目标】。保留【现有功能】，用【具体验收场景】验证。先在本地修改和测试，发布前等我确认。
+
+技能只提供工作方法。换电脑时还需要另外带上项目文件和上次的进度记录。
+
+## 其他用法
 
 **普通聊天**　打开 [通用提示词](PROMPT.md)，复制全文到新对话，末尾加上自己的任务。
 
