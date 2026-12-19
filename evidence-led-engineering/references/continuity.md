@@ -1,3 +1,5 @@
+[English](continuity.en.md) · 简体中文
+
 # 技术选型与可恢复研发
 
 ## 修改前

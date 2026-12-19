@@ -1,7 +1,11 @@
 ---
 name: evidence-led-engineering
-description: "在软件研发、缺陷排查、技术选型、版本验收或中断接续中，按用户目标建立对照，保护已有成果并用证据验证改动。适用于要求主动分析、实施或评审的工程任务。普通问答和纯文案任务无需启动完整工程流程。"
+description: "在软件研发、缺陷排查、技术选型、版本验收或中断接续中，按用户目标建立对照，保护已有成果并用证据验证改动。适用于要求主动分析、实施或评审的工程任务。普通问答和纯文案任务无需启动完整工程流程。 Use for debugging, implementation, review and recovery."
 ---
+
+[English](SKILL.en.md) · 简体中文
+
+For English tasks follow [the English instructions](SKILL.en.md). Use one language per task.
 
 # 用可核对的结果推进研发
 

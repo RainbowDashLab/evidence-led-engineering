@@ -1,3 +1,5 @@
+[English](verification.en.md) · 简体中文
+
 # 从真实需求到本人验收
 
 本文的 SDD 指规格驱动开发（Specification-Driven Development）。如项目使用其他释义，沿用项目约定。
