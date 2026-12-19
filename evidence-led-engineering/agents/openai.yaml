@@ -1,0 +1,4 @@
+interface:
+  display_name: "人机协作与工程验收"
+  short_description: "从用户场景追查根因，比较成熟方案，保护旧功能并核实交付结果"
+  default_prompt: "用 $evidence-led-engineering 帮我明确成功标准，核对现有基线，在授权范围内解决问题并说明如何验收。"
