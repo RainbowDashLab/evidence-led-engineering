@@ -2,6 +2,8 @@
 
 给 AI 一套做事方法。用它排查故障时，先复现问题，再保护原来正常的场景，最后拿修改前后的结果来验收。
 
+**1.1 更新**　追加工作前衡量边际成本与边际收益。用[四个例子](evidence-led-engineering/references/verification.md#投入与验证范围)判断什么时候该重测、换方法或收尾。安全保护和必验项照常执行。
+
 ## 换电脑后第一次用
 
 把下面一段交给新电脑上的 Codex，每台电脑安装一次即可。安装前可先打开 [技能说明](evidence-led-engineering/SKILL.md) 查看内容。
@@ -22,15 +24,15 @@
 
 **普通聊天**　打开 [通用提示词](PROMPT.md)，复制全文到新对话，末尾加上自己的任务。
 
-**Codex 用户**　下载 [独立 Skill](evidence-led-engineering-v1.0.zip)，解压后把整个 evidence-led-engineering 文件夹放进用户主目录的 .agents/skills/。在 Codex 里输入下面这句。
+**Codex 用户**　下载 [独立 Skill](evidence-led-engineering-v1.1.zip)，解压后把整个 evidence-led-engineering 文件夹放进用户主目录的 .agents/skills/。在 Codex 里输入下面这句。
 
 > 用 $evidence-led-engineering 检查为什么“苹果和香蕉你选哪个”会触发看屏幕。先只读，找出误判原因，给出能证明修好且不影响真正看屏幕需求的测试。
 
 预期得到一组可以对照的结果。普通选择题直接进入聊天，明确要求看当前画面时才进入屏幕授权流程，用户拒绝后不采集画面。只有拿到实际测试结果才能说通过。
 
-**想自己改这套方法**　下载 [完整手册](AI-Playbook-v1.0.zip)，包含 Skill、使用者指南和可编辑的提示词。两个包选一个即可。
+**想自己改这套方法**　下载 [完整手册](AI-Playbook-v1.1.zip)，包含 Skill、使用者指南和可编辑的提示词。两个包选一个即可。
 
-## 人与 AI 的工程协作手册 · 1.0
+## 人与 AI 的工程协作手册 · 1.1
 
 目标明确，技术路线开放，工程底线严格，最终结果可验证。
 
