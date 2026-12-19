@@ -1,46 +1,66 @@
-# Evidence-Led Engineering · 人机协作与工程验收
+# 人机协作与工程验收 · Evidence-Led Engineering
 
-给 AI 一套做事方法。用它排查故障时，先复现问题，再保护原来正常的场景，最后拿修改前后的结果来验收。
+**AI 说“修好了”，你怎么知道它真的修好了？**
 
-**1.1 更新**　追加工作前衡量边际成本与边际收益。用[四个例子](evidence-led-engineering/references/verification.md#投入与验证范围)判断什么时候该重测、换方法或收尾。安全保护和必验项照常执行。
+把一次含糊的报错变成能复现、能对照、能验收的任务。你说清哪里不对、什么不能丢，AI 负责找原因、比较方案，再拿结果给你看。
 
-## 换电脑后第一次用
+**v1.1**　·　[直接用提示词](PROMPT.md)　·　[下载 Codex Skill](evidence-led-engineering-v1.1.zip)　·　[完整手册](AI-Playbook-v1.1.zip)　·　[更新记录](CHANGELOG.md)
 
-把下面一段交给新电脑上的 Codex，每台电脑安装一次即可。安装前可先打开 [技能说明](evidence-led-engineering/SKILL.md) 查看内容。
+## 先试一句
+
+假设你给一个聊天助手修 Bug。输入“苹果和香蕉你选哪个？”，它却让你先打开屏幕观察。把下面这段交给已安装技能的 Codex。
 
 ```text
-请用 $skill-installer 从 https://github.com/3048213527-collab/evidence-led-engineering/tree/main/evidence-led-engineering 安装 evidence-led-engineering。若已有同名版本，先核对内容，不覆盖本地修改。完成后告诉我是否能调用。
+用 $evidence-led-engineering 排查普通选择题为什么触发看屏幕。
+保留真正的屏幕辅助。先只读，找出最早误判的位置，
+再给我一组能区分“真的修好”和“只修了这句话”的测试。
 ```
 
-## 每次开工
+你可以用这张表检查 AI 的方案。右栏是预期行为，实际结果要等测试后填写。
 
-在 Codex 打开项目，发下面这句话，把括号里的内容换成自己的需求。
+|试着问一句|应该发生什么|
+|---|---|
+|苹果和香蕉你选哪个？|直接聊天，不要求看屏幕|
+|这两条旅行路线你会怎么选？|换一种说法，也能正常回答|
+|帮我看看当前安装窗口该点哪个按钮|可以请我选择画面来源，授权前不采集|
+|把“该点哪个按钮”翻译成英文|只翻译引号里的文字|
 
-> 用 $evidence-led-engineering 帮我完成【目标】。保留【现有功能】，用【具体验收场景】验证。先在本地修改和测试，发布前等我确认。
+如果只试第一句，给“苹果”加个例外也能过关。后面三句检查的是同一类问题，以及修复时最容易误伤的正常功能。
 
-技能只提供工作方法。换电脑时还需要另外带上项目文件和上次的进度记录。
+## 选一个入口就能用
 
-## 其他用法
+|你现在想做什么|从哪里开始|
+|---|---|
+|我只想在普通聊天里试一下|复制 [通用提示词](PROMPT.md) 全文，最后加上你的任务|
+|我经常用 Codex 写程序|按下方步骤安装一次，以后选「人机协作与工程验收」|
+|我知道哪里不好用，说不清怎么改|打开 [给使用者的提问清单](OWNER.md)，挑能回答的几项|
+|我想让另一个 AI 独立检查|用配套的 [双 Codex 交叉验收工作流](https://github.com/3048213527-collab/dual-codex-review)|
 
-**普通聊天**　打开 [通用提示词](PROMPT.md)，复制全文到新对话，末尾加上自己的任务。
+### 在新电脑上安装
 
-**Codex 用户**　下载 [独立 Skill](evidence-led-engineering-v1.1.zip)，解压后把整个 evidence-led-engineering 文件夹放进用户主目录的 .agents/skills/。在 Codex 里输入下面这句。
+将这段话发给 Codex。已有同名技能时先比对，避免覆盖自己改过的内容。
 
-> 用 $evidence-led-engineering 检查为什么“苹果和香蕉你选哪个”会触发看屏幕。先只读，找出误判原因，给出能证明修好且不影响真正看屏幕需求的测试。
+```text
+请用 $skill-installer 从 https://github.com/3048213527-collab/evidence-led-engineering/tree/main/evidence-led-engineering 安装 evidence-led-engineering。
+如果已有同名版本，先对比差异，保留本地修改。安装后告诉我怎样调用。
+```
 
-预期得到一组可以对照的结果。普通选择题直接进入聊天，明确要求看当前画面时才进入屏幕授权流程，用户拒绝后不采集画面。只有拿到实际测试结果才能说通过。
+也可下载 [独立技能包](evidence-led-engineering-v1.1.zip)，解压后把整个 `evidence-led-engineering` 目录放到用户主目录下的 `.agents/skills/`。在 Codex 输入 `$` 查找技能。换电脑还要另带自己的项目和进度记录。
 
-**想自己改这套方法**　下载 [完整手册](AI-Playbook-v1.1.zip)，包含 Skill、使用者指南和可编辑的提示词。两个包选一个即可。
+## 用它验收一次交付
 
-## 人与 AI 的工程协作手册 · 1.1
+1. **开工前**，选一个失败例子和一个必须保留的正常例子。先对照最近认可的版本。
+2. **修改时**，找到首次偏离预期的环节，比较成熟实现和现有代码的适用条件。
+3. **决定是否再测**，问“如果多跑一轮，什么结果会改变决定？”模拟请求正确后，要验证回答质量就得检查真实回答。安装包变了，仍要验证新包能否恢复。
+4. **收尾时**，让 AI 分开写清模拟测试、真实环境、实际部署和真人体验。没做的项目保留为待验。
 
-目标明确，技术路线开放，工程底线严格，最终结果可验证。
+> **v1.1 的变化**　为追加测试和重构提供取舍依据。可以沿用条件未变的证据，不能靠省额度跳过安全检查或必验项。[看四个判断案例](evidence-led-engineering/references/verification.md#投入与验证范围)
 
-- [我怎样提出问题](OWNER.md) 用于梳理想法、判断方案和真人验收。
-- [直接复制的提示词](PROMPT.md) 适合任何助手。粘贴后补一句具体任务和权限即可。
-- [Codex Skill](evidence-led-engineering/SKILL.md) 可按需调用。例：用 $evidence-led-engineering 评审这次升级为什么变慢，先只读，不改代码。另一个例子：修复误判并在隔离环境回归，不部署。
-- [术语与十项原则](evidence-led-engineering/references/principles.md) · [验证方法与案例](evidence-led-engineering/references/verification.md) · [技术选型与接续](evidence-led-engineering/references/continuity.md)
+## 想深入了解？
 
-对话开场示例：用户只想问两个方案更喜欢哪个，软件却要求开启屏幕。希望普通问法都能正常发送，保留真正的屏幕辅助和权限保护。你决定实现方案，先交付可复现证据和隔离修复，发布由我决定。
+- [技能执行规则](evidence-led-engineering/SKILL.md) · 查看 AI 实际会读到什么
+- [十项设计特性](evidence-led-engineering/references/principles.md) · 排查资源竞争、状态过期和功能退化
+- [验证方法](evidence-led-engineering/references/verification.md) · 选择回归、故障注入和压力测试
+- [选型与中断接续](evidence-led-engineering/references/continuity.md) · 换人或换账号后从哪里继续
 
-更新时优先增加能改变判断的案例、边界和证据。项目路径、版本、温度阈值、授权次数和具体工具留在各项目。此目录为本地资料，不包含第三方实现或任何账号授权。
+仓库根目录保留历史压缩包，首次使用请选上方 v1.1 入口。技能提供工作方法，不能自行取得项目权限、执行发布或替你签收。当前仓库尚未指定开源许可证。
