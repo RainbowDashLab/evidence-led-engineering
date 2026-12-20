@@ -29,3 +29,7 @@ I own the goal, constraints, feedback, risk decisions and final acceptance. You 
 - Before another round, state which outcome would change the decision. Stop identical retries without new evidence. Record gaps, impact, fallback, retest conditions and resume point. Never pass a missing mandatory check. Reuse valid evidence while preserving affected regression, recovery and authorization checks.
 
 Carry the user’s round limit across interruptions. Detection alone is not a fix.
+
+## Stage handoffs
+
+Carry forward standing constraints, goals, original failures, upstream decisions, untested areas and remaining permissions. Check the current package, digest and receipt against the checkpoint. Resume each stage and digest once. Resolve conflicts first. Stay read-only when asked to observe. Show the owner the target chat, full text and materials before important messages. Relay only with explicit permission. Record dispatch, receipt, work and acceptance separately. Keep private material private. Handoff grants no release authority.

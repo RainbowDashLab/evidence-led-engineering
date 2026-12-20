@@ -2,7 +2,7 @@
 
 # Evidence-Led Engineering
 
-[Home](../README.md) · [Prompt](../PROMPT.en.md) · [Skill ZIP](../downloads/evidence-led-engineering-v1.4.zip) · [Handbook](../downloads/AI-Playbook-v1.4.zip) · [Changelog](../CHANGELOG.en.md)
+[Home](../README.md) · [Prompt](../PROMPT.en.md) · [Skill ZIP](../downloads/evidence-led-engineering-v1.5.zip) · [Handbook](../downloads/AI-Playbook-v1.5.zip) · [Changelog](../CHANGELOG.en.md)
 
 Describe the symptom, constraints and a way to judge success. Let the assistant investigate possible causes and verify what changed.
 
@@ -33,7 +33,7 @@ Use $skill-installer to install evidence-led-engineering from https://github.com
 Compare any existing copy first, preserve local changes and explain how to invoke it.
 ```
 
-Alternatively extract the [skill ZIP](../downloads/evidence-led-engineering-v1.4.zip) and place the entire evidence-led-engineering directory under `.agents/skills/` in your home directory. Type `$` in Codex and look for Evidence-Led Engineering. Transfer your project and progress records separately.
+Alternatively extract the [skill ZIP](../downloads/evidence-led-engineering-v1.5.zip) and place the entire evidence-led-engineering directory under `.agents/skills/` in your home directory. Type `$` in Codex and look for Evidence-Led Engineering. Transfer your project and progress records separately.
 
 ## Verify a delivery
 
@@ -54,4 +54,4 @@ If tests finished before the report was written, verify the version and results 
 
 [Skill instructions](../evidence-led-engineering/SKILL.en.md) · [Design and diagnosis](../evidence-led-engineering/references/principles.en.md) · [Test selection and four cost decisions](../evidence-led-engineering/references/verification.en.md#cost-and-scope) · [Continuity](../evidence-led-engineering/references/continuity.en.md)
 
-Choose v1.4 for the bilingual edition. Historical packages are retained. Installing a skill grants no project permissions, release authority or user acceptance. No open-source license has been selected.
+Choose v1.5 for the bilingual edition. Historical packages are retained. Installing a skill grants no project permissions, release authority or user acceptance. No open-source license has been selected.
